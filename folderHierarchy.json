@@ -5475,6 +5475,40 @@
             "choose": true
           },
           {
+            "id": "1J2IRppV--XrunhNZ2x-3cjAciFQ4NB_S",
+            "name": "Fundamentals_Of_LA_Calculus_Differential_Equations (MA211TB)",
+            "mimeType": "application/vnd.google-apps.folder",
+            "children": [
+              {
+                "id": "1FRtsObcHry_C4JqVmzufUPsQPR4-hQS0",
+                "name": "Lab",
+                "mimeType": "application/vnd.google-apps.folder",
+                "children": []
+              },
+              {
+                "id": "1uppvHnUCvUKjmZzqKfxAbC4awnp37COt",
+                "name": "Notes",
+                "mimeType": "application/vnd.google-apps.folder",
+                "children": []
+              },
+              {
+                "id": "1XYR_vOSLw0YhwgpsUmqnhJozDl_Ynosb",
+                "name": "QP",
+                "mimeType": "application/vnd.google-apps.folder",
+                "children": [
+                  {
+                    "id": "1QQ-JbRP8g1mBlULL64PNXKRY7DGAjXI9",
+                    "name": "MA211TB_PHYCY_26_CIE2.pdf",
+                    "mimeType": "application/pdf",
+                    "children": [],
+                    "webViewLink": "https://drive.google.com/file/d/1QQ-JbRP8g1mBlULL64PNXKRY7DGAjXI9/preview",
+                    "webContentLink": "https://drive.google.com/uc?id=1QQ-JbRP8g1mBlULL64PNXKRY7DGAjXI9&export=download"
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "id": "1qXMAr2rIasXPrMKM_W0SnLs00-qM94GF",
             "name": "Idea lab (22ME28)",
             "mimeType": "application/vnd.google-apps.folder",
