@@ -6777,6 +6777,40 @@
                 "webContentLink": "https://drive.google.com/uc?id=12Pc-zaV6yiJDldbGsUhzp7eRn8KurtlA&export=download"
               }
             ]
+          },
+          {
+            "id": "1ecUGg_tv-Ei-2Z9TZZTETYDp28eW6df7",
+            "name": "Principles_of_Electronics_Engineering (EC113ATC)",
+            "mimeType": "application/vnd.google-apps.folder",
+            "children": [
+              {
+                "id": "13DF6hZfgqVGyiCAtDv2HjM0V_R6rFvMT",
+                "name": "Lab",
+                "mimeType": "application/vnd.google-apps.folder",
+                "children": []
+              },
+              {
+                "id": "1-eZKS68Mx3dL9OkPRoXfxqyfI4o59BHJ",
+                "name": "Notes",
+                "mimeType": "application/vnd.google-apps.folder",
+                "children": []
+              },
+              {
+                "id": "1WwRnu7YIAE-81K8FCVknC8mBePtBqBdr",
+                "name": "QP",
+                "mimeType": "application/vnd.google-apps.folder",
+                "children": [
+                  {
+                    "id": "1gi8l_nzT4SD4fa-HDiXVQf-S2zYmh_VK",
+                    "name": "EC113ATC_PHYCY_26_CIE2.pdf",
+                    "mimeType": "application/pdf",
+                    "children": [],
+                    "webViewLink": "https://drive.google.com/file/d/1gi8l_nzT4SD4fa-HDiXVQf-S2zYmh_VK/preview",
+                    "webContentLink": "https://drive.google.com/uc?id=1gi8l_nzT4SD4fa-HDiXVQf-S2zYmh_VK&export=download"
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
