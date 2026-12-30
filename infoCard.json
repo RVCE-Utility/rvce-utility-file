@@ -1,6 +1,18 @@
 [
   {
-    "id": "10",
-    "content": "<div>\n<h4>NOTE: If possible, upload your college/class materials on the contribute page to help fellow students.</h4>\n\n<h3>\n\n\n🎉 New Updates Available!</br></h3>\n\n<h4>📚 New Attendance Feature:</h4>\n<ul>\n<li>-<strong> Now Anyone can publish their created timetable, so that others can directly import it and use. </strong></li>\n</ul>\n<br></br>\n<h4>📚 New Resources Added:</h4>\n<ul>\n<li><strong>4th Sem (CSE, ECE)</strong></li>\n<li><strong>5th Sem (CSE)</strong></li>\n<li><strong>6th Sem (CSE-AIML)</strong></li>\n</ul>\n\n<p>To access them:</p>\n<ul>\n<li>Navigate to the <strong>RESOURCES</strong> page</li>\n<li>Click on the <strong>Filter icon</strong></li>\n<li>Change the semester selection to view the materials</li>\n</ul>\n<hr/>\n</div>"
+    "id": "11",
+    "type": "update",
+    "title": "New updates available",
+    "intro": "If possible, upload your college or class materials on the Contribute page to help fellow students.",
+    "sections": [
+      {
+        "heading": "New Website for ECE Students",
+        "points": []
+      }
+    ],
+    "linkLabel": "Namma ECE Notes",
+    "url": "https://namma-notes-ece.netlify.app/",
+    "date": "2026-12-30T19:22:43.732Z",
+    "content": "<h3>New updates available</h3><p>If possible, upload your college or class materials on the Contribute page to help fellow students.</p><h4>New Website for ECE Students</h4>"
   }
 ]
